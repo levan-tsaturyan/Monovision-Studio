@@ -1,0 +1,73 @@
+@use '/src/sass/base/variables' as *;
+
+.about {
+  padding: 80px 0 clamp(3.125rem, 1.875rem + 2.6042vw, 5rem) 0;
+  background-color: $light;
+  &__title {
+    margin-bottom: 20px;
+    font-style: italic;
+    font-weight: 400;
+    font-size: 12px;
+    color: $dark;
+  }
+  &__text {
+    margin-bottom: clamp(2.5rem, 0.8333rem + 3.4722vw, 5rem);
+    max-width: 1100px;
+    font-weight: 400;
+    font-size: clamp(1.5rem, 0.8333rem + 1.3889vw, 2.5rem);
+    color: $dark;
+    span {
+      color: #a5a5a5;
+    }
+  }
+  &__wrapper {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    ul {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      padding-left: 0;
+      li {
+        position: relative;
+        list-style-type: none;
+        font-weight: 400;
+        font-size: 16px;
+        color: $dark;
+        &:first-child::before {
+          content: '';
+          position: absolute;
+          display: block;
+          top: 2px;
+          left: clamp(-2.1875rem, -1.1458rem + -0.8681vw, -1.5625rem);
+          width: 15px;
+          height: 15px;
+          background: url('/src/icons/about/Camera.svg') center center / cover no-repeat;
+        }
+        &:last-child::before {
+          content: '';
+          position: absolute;
+          display: block;
+          top: 2px;
+          left: clamp(-2.1875rem, -1.1458rem + -0.8681vw, -1.5625rem);
+          width: 15px;
+          height: 15px;
+          background: url('/src/icons/about/Edit.svg') center center / cover no-repeat;
+        }
+      }
+    }
+  }
+  &__services {
+    margin-bottom: 20px;
+    font-style: italic;
+    font-weight: 400;
+    font-size: 16px;
+    color: $dark;
+  }
+  &__second p {
+    font-weight: 400;
+    font-size: 20px;
+    letter-spacing: 0.02em;
+    color: $dark;
+  }
+}

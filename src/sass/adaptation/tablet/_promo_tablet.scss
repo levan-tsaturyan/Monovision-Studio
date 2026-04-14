@@ -1,0 +1,21 @@
+@media screen and (max-width: 768px) {
+  .promo {
+    background-image: url('/src/tablet_img/Bg.jpg');
+    padding-top: clamp(3.125rem, 1.6263rem + 6.3776vw, 4.6875rem);
+    &__title {
+      margin-bottom: clamp(1.875rem, -1.1224rem + 12.7551vw, 5rem);
+      font-size: clamp(1.625rem, 0.3061rem + 5.6122vw, 3rem);
+    }
+    &__subtitle {
+      font-size: clamp(1rem, 0.0408rem + 4.0816vw, 2rem);
+    }
+    &__address {
+      margin-top: clamp(5rem, 23.7347rem + -39.0306vw, 14.5625rem);
+    }
+    li {
+      &:nth-last-child(-n + 6) {
+        display: none;
+      }
+    }
+  }
+}

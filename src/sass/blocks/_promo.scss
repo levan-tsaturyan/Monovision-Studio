@@ -1,0 +1,66 @@
+@use '/src/sass/base/variables' as *;
+
+.promo {
+  position: relative;
+  padding-top: 75px;
+  background: url('/src/img/promo/Bg.jpg') center center / cover no-repeat;
+  min-height: 100vh;
+  &__title {
+    margin-bottom: clamp(5rem, 3.1667rem + 3.8194vw, 7.75rem);
+    font-weight: 400;
+    font-size: clamp(3rem, 2.5rem + 1.0417vw, 3.75rem);
+    text-transform: uppercase;
+    color: $light;
+  }
+  &__subtitle {
+    margin-bottom: 20px;
+    font-weight: 100;
+    font-size: 32px;
+    color: $light;
+  }
+  &__address {
+    position: relative;
+    margin-top: clamp(5rem, 4.1667rem + 1.7361vw, 6.25rem);
+    font-weight: 100;
+    font-size: 16px;
+    color: $light;
+    address {
+      font-style: normal;
+    }
+    &::before {
+      content: '';
+      display: block;
+      position: absolute;
+      top: clamp(-0.9375rem, 0.1042rem + -0.8681vw, -0.3125rem);
+      left: clamp(-2.8125rem, -1.25rem + -1.3021vw, -1.875rem);
+      width: clamp(1.875rem, 1.4583rem + 0.8681vw, 2.5rem);
+      height: clamp(2.3125rem, 1.8125rem + 1.0417vw, 3.0625rem);
+      background: url('/src/icons/promo/Arrow.svg') center center / cover no-repeat;
+    }
+  }
+  &__tel {
+    color: inherit;
+    text-decoration: none;
+  }
+  &__keywords {
+    position: absolute;
+    bottom: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 4px clamp(0.9375rem, -13.4375rem + 29.9479vw, 22.5rem);
+    background: linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.04) 0%,
+      rgba(255, 255, 255, 0.12) 50%,
+      rgba(255, 255, 255, 0.2) 100%
+    );
+    li {
+      list-style-type: none;
+      font-weight: 100;
+      font-size: 10px;
+      color: $light;
+    }
+  }
+}

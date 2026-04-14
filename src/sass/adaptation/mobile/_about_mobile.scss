@@ -1,0 +1,10 @@
+@media screen and (max-width: 376px) {
+  .about__wrapper ul li {
+    &:first-child::before {
+      display: none;
+    }
+    &:last-child::before {
+      display: none;
+    }
+  }
+}

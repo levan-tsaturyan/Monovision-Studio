@@ -1,0 +1,25 @@
+@use '/src/sass/base/basic';
+@use '/src/sass/base/variables';
+
+@use '/src/sass/ui/button';
+@use '/src/sass/ui/title';
+
+@use '/src/sass/blocks/promo';
+@use '/src/sass/blocks/about';
+@use '/src/sass/blocks/portfolio';
+@use '/src/sass/blocks/inspiration';
+@use '/src/sass/blocks/customers';
+@use '/src/sass/blocks/footer';
+
+@use '/src/sass/adaptation/tablet/promo_tablet';
+@use '/src/sass/adaptation/tablet/about_tablet';
+@use '/src/sass/adaptation/tablet/inspiration_tablet';
+@use '/src/sass/adaptation/tablet/customers_tablet';
+@use '/src/sass/adaptation/tablet/footer_tablet';
+
+@use '/src/sass/adaptation/mobile/promo_mobile';
+@use '/src/sass/adaptation/mobile/about_mobile';
+@use '/src/sass/adaptation/mobile/portfolio_mobile';
+@use '/src/sass/adaptation/mobile/inspiration_mobile';
+@use '/src/sass/adaptation/mobile/customers_mobile';
+@use '/src/sass/adaptation/mobile/footer_mobile';

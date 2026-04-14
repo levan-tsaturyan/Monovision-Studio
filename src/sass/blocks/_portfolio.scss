@@ -1,0 +1,16 @@
+@use '/src/sass/base/variables' as *;
+
+.portfolio {
+  background-color: $light;
+  &__wrapper {
+    display: grid;
+    grid-template: repeat(2, 1fr) 1.5fr / repeat(2, 1fr);
+    gap: clamp(1.875rem, 1.0417rem + 1.7361vw, 3.125rem)
+      clamp(1.25rem, 0.8333rem + 0.8681vw, 1.875rem);
+    img {
+      height: 100%;
+      width: 100%;
+      box-shadow: 5px 5px 10px 0 rgba(0, 0, 0, 0.25);
+    }
+  }
+}

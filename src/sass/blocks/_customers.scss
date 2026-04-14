@@ -1,0 +1,15 @@
+@use '/src/sass/base/variables' as *;
+
+.customers {
+  padding-bottom: clamp(3.125rem, 1.0417rem + 4.3403vw, 6.25rem);
+  background-color: $light;
+  &__wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: clamp(1.25rem, 0.8333rem + 0.8681vw, 1.875rem);
+    img {
+      width: calc((100% - 90px) / 4);
+      box-shadow: 7px 7px 12px 0 rgba(0, 0, 0, 0.25);
+    }
+  }
+}

@@ -1,0 +1,12 @@
+@media screen and (max-width: 768px) {
+  .inspiration__wrapper {
+    grid-template: repeat(4, 1fr) / repeat(2, 1fr);
+    gap: clamp(1.25rem, 0.6505rem + 2.551vw, 1.875rem) 20px;
+    .tenement {
+      grid-area: 2 / 2 / 4 / 3;
+    }
+    .sky {
+      grid-column: 1/3;
+    }
+  }
+}

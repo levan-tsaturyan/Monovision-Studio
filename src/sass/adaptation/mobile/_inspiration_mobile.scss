@@ -1,0 +1,12 @@
+@media screen and (max-width: 376px) {
+  .inspiration__wrapper {
+    grid-template: repeat(3, 1fr) 2.1fr 1fr 0.5fr / 1fr;
+    .tenement {
+      grid-row: auto;
+      grid-column: auto;
+    }
+    .sky {
+      grid-column: auto;
+    }
+  }
+}

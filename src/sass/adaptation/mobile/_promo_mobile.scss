@@ -1,0 +1,15 @@
+@media screen and (max-width: 376px) {
+  .promo {
+    background-image: url('/src/mobile_img/Bg.jpg');
+    &__address {
+      &::before {
+        display: none;
+      }
+    }
+    li {
+      &:nth-last-child(-n + 11) {
+        display: none;
+      }
+    }
+  }
+}

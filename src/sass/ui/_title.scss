@@ -1,0 +1,27 @@
+@use '/src/sass/base/variables' as *;
+
+.title {
+  margin-bottom: clamp(2.6875rem, 2.2708rem + 0.8681vw, 3.3125rem);
+  font-weight: 400;
+  font-size: clamp(2.25rem, 2.0833rem + 0.3472vw, 2.5rem);
+  color: $dark;
+  text-align: center;
+  span {
+    position: relative;
+    &::after {
+      content: '';
+      display: block;
+      position: absolute;
+      right: 0;
+      width: 75px;
+      border: 2px solid #000;
+      height: 0px;
+    }
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .title {
+    font-size: clamp(1.5rem, 0.7806rem + 3.0612vw, 2.25rem);
+  }
+}

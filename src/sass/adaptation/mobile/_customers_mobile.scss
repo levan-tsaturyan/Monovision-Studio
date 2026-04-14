@@ -1,0 +1,8 @@
+@media screen and (max-width: 376px) {
+  .customers__wrapper {
+    row-gap: 20px;
+    img {
+      width: calc((100% - 36px) / 2);
+    }
+  }
+}

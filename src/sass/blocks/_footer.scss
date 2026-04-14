@@ -1,0 +1,41 @@
+@use '/src/sass/base/variables' as *;
+
+.footer {
+  padding: clamp(1.875rem, -0.5417rem + 5.0347vw, 5.5rem) 0 clamp(2.5rem, 0.5rem + 4.1667vw, 5.5rem)
+    0;
+  background: #000;
+  &__wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    ul {
+      display: flex;
+      gap: clamp(1.5625rem, 1.2628rem + 1.2755vw, 1.875rem);
+      padding-left: 0;
+      li a {
+        border: 1px solid $light;
+        width: 32px;
+        height: 32px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 0 auto;
+        padding: 5px;
+        list-style-type: none;
+      }
+    }
+  }
+  address {
+    font-weight: 400;
+    font-size: 20px;
+    color: $light;
+    font-style: normal;
+  }
+
+  .footer__tel {
+    font-weight: 400;
+    font-size: 20px;
+    color: $light;
+    text-decoration: none;
+  }
+}

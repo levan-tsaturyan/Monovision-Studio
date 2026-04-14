@@ -1,0 +1,8 @@
+@media screen and (max-width: 768px) {
+  .customers__wrapper {
+    column-gap: clamp(1.25rem, 3.2092rem + -4.0816vw, 2.25rem);
+    img {
+      width: calc((100% - 60px) / 4);
+    }
+  }
+}

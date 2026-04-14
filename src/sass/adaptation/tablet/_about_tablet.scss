@@ -1,0 +1,25 @@
+@media screen and (max-width: 768px) {
+  .about {
+    padding-top: clamp(3.125rem, 1.3265rem + 7.6531vw, 5rem);
+    &__text {
+      margin-bottom: clamp(1.25rem, 0.051rem + 5.102vw, 2.5rem);
+      font-size: clamp(1rem, 0.5204rem + 2.0408vw, 1.5rem);
+    }
+    &__wrapper {
+      grid-template-columns: repeat(1, 1fr);
+      ul {
+        gap: clamp(0.3125rem, 0.0128rem + 1.2755vw, 0.625rem);
+        li {
+          font-size: clamp(0.875rem, 0.7551rem + 0.5102vw, 1rem);
+        }
+      }
+    }
+    &__services {
+      font-size: clamp(0.75rem, 0.5102rem + 1.0204vw, 1rem);
+    }
+    &__second p {
+      margin-top: clamp(1.25rem, 0.051rem + 5.102vw, 2.5rem);
+      font-size: clamp(0.75rem, 0.2704rem + 2.0408vw, 1.25rem);
+    }
+  }
+}
